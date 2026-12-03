@@ -19,7 +19,7 @@
             "open_issues": 15,
             "owner": "EleutherAI",
             "repo": "gpt-neo",
-            "stars": 8247,
+            "stars": 8246,
             "topics": [
               "gpt",
               "gpt-2",
@@ -43,10 +43,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-12-01T17:50:15Z",
-            "open_issues": 1271,
+            "open_issues": 1272,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77632,
+            "stars": 77629,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:45.829Z"
@@ -67,7 +67,7 @@
             "open_issues": 879,
             "owner": "google-research",
             "repo": "bert",
-            "stars": 40017,
+            "stars": 40016,
             "topics": [
               "google",
               "natural-language-processing",
@@ -90,11 +90,11 @@
             "id": 155220641,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T21:11:01Z",
-            "open_issues": 1234,
+            "last_commit": "2026-12-03T01:55:30Z",
+            "open_issues": 1241,
             "owner": "huggingface",
             "repo": "transformers",
-            "stars": 169485,
+            "stars": 169554,
             "topics": [
               "audio",
               "deep-learning",
@@ -135,7 +135,7 @@
             "open_issues": 589,
             "owner": "tensorflow",
             "repo": "tensor2tensor",
-            "stars": 17475,
+            "stars": 17474,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -162,7 +162,7 @@
             "open_issues": 589,
             "owner": "tensorflow",
             "repo": "tensor2tensor",
-            "stars": 17475,
+            "stars": 17474,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -189,7 +189,7 @@
             "open_issues": 197,
             "owner": "openai",
             "repo": "gpt-2",
-            "stars": 25016,
+            "stars": 25017,
             "topics": [
               "paper"
             ]
@@ -254,7 +254,7 @@
             "open_issues": 189,
             "owner": "zihangdai",
             "repo": "xlnet",
-            "stars": 6196,
+            "stars": 6195,
             "topics": [
               "deep-learning",
               "nlp",
@@ -541,11 +541,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T20:22:56Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39625,
+            "stars": 39634,
             "topics": [
               "ai",
               "machine-learning",
@@ -684,7 +684,7 @@
             "open_issues": 55,
             "owner": "airsplay",
             "repo": "lxmert",
-            "stars": 969,
+            "stars": 968,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:45.829Z"
@@ -726,7 +726,7 @@
             "open_issues": 3,
             "owner": "openai",
             "repo": "gpt-3",
-            "stars": 15683,
+            "stars": 15684,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:45.829Z"
@@ -839,11 +839,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T20:22:56Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39625,
+            "stars": 39634,
             "topics": [
               "ai",
               "machine-learning",
@@ -864,11 +864,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T20:22:56Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39625,
+            "stars": 39634,
             "topics": [
               "ai",
               "machine-learning",
@@ -1048,7 +1048,7 @@
             "open_issues": 64,
             "owner": "PaddlePaddle",
             "repo": "Knover",
-            "stars": 668,
+            "stars": 666,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:45.829Z"
@@ -1069,7 +1069,7 @@
             "open_issues": 305,
             "owner": "PaddlePaddle",
             "repo": "PaddleNLP",
-            "stars": 12998,
+            "stars": 12997,
             "topics": [
               "bert",
               "compression",
@@ -1137,7 +1137,7 @@
             "open_issues": 3,
             "owner": "castorini",
             "repo": "DeeBERT",
-            "stars": 161,
+            "stars": 160,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:45.829Z"
@@ -1208,11 +1208,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T20:22:56Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39625,
+            "stars": 39634,
             "topics": [
               "ai",
               "machine-learning",
@@ -1338,11 +1338,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T20:22:56Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39625,
+            "stars": 39634,
             "topics": [
               "ai",
               "machine-learning",
@@ -1392,11 +1392,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T20:22:56Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39625,
+            "stars": 39634,
             "topics": [
               "ai",
               "machine-learning",
@@ -1538,11 +1538,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T20:22:56Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39625,
+            "stars": 39634,
             "topics": [
               "ai",
               "machine-learning",
@@ -1590,11 +1590,11 @@
             "id": 155220641,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T21:11:01Z",
-            "open_issues": 1234,
+            "last_commit": "2026-12-03T01:55:30Z",
+            "open_issues": 1241,
             "owner": "huggingface",
             "repo": "transformers",
-            "stars": 169485,
+            "stars": 169554,
             "topics": [
               "audio",
               "deep-learning",
@@ -1750,7 +1750,7 @@
             "open_issues": 691,
             "owner": "microsoft",
             "repo": "unilm",
-            "stars": 22253,
+            "stars": 22254,
             "topics": [
               "beit",
               "beit-3",
@@ -1880,11 +1880,11 @@
             "id": 176982014,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T21:48:06Z",
-            "open_issues": 2255,
+            "last_commit": "2026-12-03T03:09:22Z",
+            "open_issues": 2313,
             "owner": "NVIDIA",
             "repo": "Megatron-LM",
-            "stars": 18604,
+            "stars": 18609,
             "topics": [
               "large-language-models",
               "model-para",
@@ -1947,11 +1947,11 @@
             "id": 155220641,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T21:11:01Z",
-            "open_issues": 1234,
+            "last_commit": "2026-12-03T01:55:30Z",
+            "open_issues": 1241,
             "owner": "huggingface",
             "repo": "transformers",
-            "stars": 169485,
+            "stars": 169554,
             "topics": [
               "audio",
               "deep-learning",
@@ -2223,11 +2223,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T20:22:56Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39625,
+            "stars": 39634,
             "topics": [
               "ai",
               "machine-learning",
@@ -2274,11 +2274,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T20:22:56Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39625,
+            "stars": 39634,
             "topics": [
               "ai",
               "machine-learning",
@@ -2707,7 +2707,7 @@
             "open_issues": 87,
             "owner": "salesforce",
             "repo": "CodeT5",
-            "stars": 3082,
+            "stars": 3083,
             "topics": [
               "code-generation",
               "code-intelligence",
@@ -2755,7 +2755,7 @@
             "open_issues": 126,
             "owner": "google-research",
             "repo": "language",
-            "stars": 1827,
+            "stars": 1828,
             "topics": [
               "machine-learning",
               "natural-language-processing",
@@ -2780,7 +2780,7 @@
             "open_issues": 314,
             "owner": "NielsRogge",
             "repo": "Transformers-Tutorials",
-            "stars": 11789,
+            "stars": 11788,
             "topics": [
               "bert",
               "gpt-2",
@@ -2839,7 +2839,7 @@
             "open_issues": 691,
             "owner": "microsoft",
             "repo": "unilm",
-            "stars": 22253,
+            "stars": 22254,
             "topics": [
               "beit",
               "beit-3",
@@ -2881,7 +2881,7 @@
             "open_issues": 691,
             "owner": "microsoft",
             "repo": "unilm",
-            "stars": 22253,
+            "stars": 22254,
             "topics": [
               "beit",
               "beit-3",
@@ -2986,7 +2986,7 @@
             "open_issues": 359,
             "owner": "google-deepmind",
             "repo": "deepmind-research",
-            "stars": 15325,
+            "stars": 15329,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:45.829Z"
@@ -3007,7 +3007,7 @@
             "open_issues": 7,
             "owner": "ZhuiyiTechnology",
             "repo": "roformer",
-            "stars": 1169,
+            "stars": 1168,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:45.829Z"
@@ -3143,7 +3143,7 @@
             "open_issues": 691,
             "owner": "microsoft",
             "repo": "unilm",
-            "stars": 22253,
+            "stars": 22254,
             "topics": [
               "beit",
               "beit-3",
@@ -3234,7 +3234,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T21:57:48.988Z",
+    "last_updated": "2026-12-03T03:09:37.630Z",
     "original_repository_info": {
       "archived": false,
       "description": "💁 Awesome Treasure of Transformers Models for Natural Language processing contains papers, videos, blogs, official repo along with colab Notebooks. 🛫☑️",
